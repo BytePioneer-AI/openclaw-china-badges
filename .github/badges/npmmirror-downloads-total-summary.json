@@ -7,7 +7,7 @@
     "end": "2026-11-28",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 98328,
+  "totalDownloads": 98333,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -28,7 +28,7 @@
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 13791,
+      "downloads": 13792,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
@@ -39,13 +39,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-11-28",
-          "downloads": 13791
+          "downloads": 13792
         }
       ]
     },
     {
       "name": "@openclaw-china/feishu-china",
-      "downloads": 7756,
+      "downloads": 7757,
       "status": "ok",
       "createdAt": "2026-02-08T11:04:21.987Z",
       "period": {
@@ -56,13 +56,13 @@
         {
           "start": "2026-02-08",
           "end": "2026-11-28",
-          "downloads": 7756
+          "downloads": 7757
         }
       ]
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 9808,
+      "downloads": 9809,
       "status": "ok",
       "createdAt": "2026-02-06T06:31:54.761Z",
       "period": {
@@ -73,13 +73,13 @@
         {
           "start": "2026-02-06",
           "end": "2026-11-28",
-          "downloads": 9808
+          "downloads": 9809
         }
       ]
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 27606,
+      "downloads": 27607,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
@@ -90,7 +90,7 @@
         {
           "start": "2026-01-30",
           "end": "2026-11-28",
-          "downloads": 27606
+          "downloads": 27607
         }
       ]
     },
@@ -113,7 +113,7 @@
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 14834,
+      "downloads": 14835,
       "status": "ok",
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
@@ -124,7 +124,7 @@
         {
           "start": "2026-01-30",
           "end": "2026-11-28",
-          "downloads": 14834
+          "downloads": 14835
         }
       ]
     },
