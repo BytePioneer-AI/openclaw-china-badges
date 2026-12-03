@@ -4,91 +4,91 @@
   "registry": "npm public registry",
   "period": {
     "label": "npm public API longest window",
-    "start": "2025-06-02",
-    "end": "2026-12-02",
+    "start": "2025-06-03",
+    "end": "2026-12-03",
     "months": 18
   },
-  "totalDownloads": 262111,
+  "totalDownloads": 262256,
   "packages": [
     {
       "name": "@openclaw-china/channels",
-      "downloads": 26914,
+      "downloads": 26918,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 32862,
+      "downloads": 32879,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/feishu-china",
-      "downloads": 20696,
+      "downloads": 20699,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 23119,
+      "downloads": 23123,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 68708,
+      "downloads": 68783,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 6034,
+      "downloads": 6043,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 46243,
+      "downloads": 46262,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 30550,
+      "downloads": 30554,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     },
     {
       "name": "@openclaw-china/wecom-kf",
-      "downloads": 6985,
+      "downloads": 6995,
       "status": "ok",
       "period": {
-        "start": "2025-06-02",
-        "end": "2026-12-02"
+        "start": "2025-06-03",
+        "end": "2026-12-03"
       }
     }
   ],
