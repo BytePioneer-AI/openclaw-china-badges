@@ -7,7 +7,7 @@
     "end": "2026-12-04",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 98499,
+  "totalDownloads": 98502,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -79,7 +79,7 @@
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 27691,
+      "downloads": 27693,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
@@ -90,13 +90,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-04",
-          "downloads": 27691
+          "downloads": 27693
         }
       ]
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 2484,
+      "downloads": 2485,
       "status": "ok",
       "createdAt": "2026-03-20T16:40:15.695Z",
       "period": {
@@ -107,7 +107,7 @@
         {
           "start": "2026-03-20",
           "end": "2026-12-04",
-          "downloads": 2484
+          "downloads": 2485
         }
       ]
     },
