@@ -7,7 +7,7 @@
     "end": "2026-12-05",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 98533,
+  "totalDownloads": 98534,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -28,7 +28,7 @@
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 13814,
+      "downloads": 13815,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
@@ -39,7 +39,7 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-05",
-          "downloads": 13814
+          "downloads": 13815
         }
       ]
     },
