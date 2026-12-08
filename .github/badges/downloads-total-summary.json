@@ -3,18 +3,18 @@
   "scope": "openclaw-china",
   "label": "downloads",
   "description": "Combined total of npm public registry and npmmirror totals.",
-  "totalDownloads": 362360,
+  "totalDownloads": 362522,
   "sources": [
     {
       "id": "npm",
       "registry": "npm public registry",
-      "totalDownloads": 263783,
+      "totalDownloads": 263919,
       "badgeFileBase": "npm-downloads-18m"
     },
     {
       "id": "npmmirror",
       "registry": "npmmirror",
-      "totalDownloads": 98577,
+      "totalDownloads": 98603,
       "badgeFileBase": "npmmirror-downloads-total"
     }
   ]

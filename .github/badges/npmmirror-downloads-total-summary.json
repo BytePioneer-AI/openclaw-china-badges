@@ -7,11 +7,11 @@
     "end": "2026-12-08",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 98577,
+  "totalDownloads": 98603,
   "packages": [
     {
       "name": "@openclaw-china/channels",
-      "downloads": 8079,
+      "downloads": 8081,
       "status": "ok",
       "createdAt": "2026-01-30T05:37:34.674Z",
       "period": {
@@ -22,13 +22,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-08",
-          "downloads": 8079
+          "downloads": 8081
         }
       ]
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 13820,
+      "downloads": 13824,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
@@ -39,13 +39,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-08",
-          "downloads": 13820
+          "downloads": 13824
         }
       ]
     },
     {
       "name": "@openclaw-china/feishu-china",
-      "downloads": 7775,
+      "downloads": 7780,
       "status": "ok",
       "createdAt": "2026-02-08T11:04:21.987Z",
       "period": {
@@ -56,13 +56,13 @@
         {
           "start": "2026-02-08",
           "end": "2026-12-08",
-          "downloads": 7775
+          "downloads": 7780
         }
       ]
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 9832,
+      "downloads": 9835,
       "status": "ok",
       "createdAt": "2026-02-06T06:31:54.761Z",
       "period": {
@@ -73,13 +73,13 @@
         {
           "start": "2026-02-06",
           "end": "2026-12-08",
-          "downloads": 9832
+          "downloads": 9835
         }
       ]
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 27732,
+      "downloads": 27736,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
@@ -90,13 +90,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-08",
-          "downloads": 27732
+          "downloads": 27736
         }
       ]
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 2487,
+      "downloads": 2489,
       "status": "ok",
       "createdAt": "2026-03-20T16:40:15.695Z",
       "period": {
@@ -107,13 +107,13 @@
         {
           "start": "2026-03-20",
           "end": "2026-12-08",
-          "downloads": 2487
+          "downloads": 2489
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 14858,
+      "downloads": 14860,
       "status": "ok",
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
@@ -124,13 +124,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-08",
-          "downloads": 14858
+          "downloads": 14860
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11638,
+      "downloads": 11641,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
@@ -141,13 +141,13 @@
         {
           "start": "2026-02-04",
           "end": "2026-12-08",
-          "downloads": 11638
+          "downloads": 11641
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-kf",
-      "downloads": 2356,
+      "downloads": 2357,
       "status": "ok",
       "createdAt": "2026-03-17T16:14:42.837Z",
       "period": {
@@ -158,7 +158,7 @@
         {
           "start": "2026-03-17",
           "end": "2026-12-08",
-          "downloads": 2356
+          "downloads": 2357
         }
       ]
     }
