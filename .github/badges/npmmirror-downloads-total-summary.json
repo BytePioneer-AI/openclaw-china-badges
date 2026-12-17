@@ -4,10 +4,10 @@
   "registry": "npmmirror",
   "period": {
     "label": "npmmirror historical total aggregated by yearly range API",
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 98815,
+  "totalDownloads": 98890,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -16,30 +16,30 @@
       "createdAt": "2026-01-30T05:37:34.674Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "downloads": 8092
         }
       ]
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 13857,
+      "downloads": 13919,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-16",
-          "downloads": 13857
+          "end": "2026-12-17",
+          "downloads": 13919
         }
       ]
     },
@@ -50,30 +50,30 @@
       "createdAt": "2026-02-08T11:04:21.987Z",
       "period": {
         "start": "2026-02-08",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-02-08",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "downloads": 7790
         }
       ]
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 9849,
+      "downloads": 9850,
       "status": "ok",
       "createdAt": "2026-02-06T06:31:54.761Z",
       "period": {
         "start": "2026-02-06",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-02-06",
-          "end": "2026-12-16",
-          "downloads": 9849
+          "end": "2026-12-17",
+          "downloads": 9850
         }
       ]
     },
@@ -84,81 +84,81 @@
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-16",
+          "end": "2026-12-17",
           "downloads": 27814
         }
       ]
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 2501,
+      "downloads": 2502,
       "status": "ok",
       "createdAt": "2026-03-20T16:40:15.695Z",
       "period": {
         "start": "2026-03-20",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-03-20",
-          "end": "2026-12-16",
-          "downloads": 2501
+          "end": "2026-12-17",
+          "downloads": 2502
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 14890,
+      "downloads": 14892,
       "status": "ok",
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-16",
-          "downloads": 14890
+          "end": "2026-12-17",
+          "downloads": 14892
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11652,
+      "downloads": 11660,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
         "start": "2026-02-04",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-02-04",
-          "end": "2026-12-16",
-          "downloads": 11652
+          "end": "2026-12-17",
+          "downloads": 11660
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-kf",
-      "downloads": 2370,
+      "downloads": 2371,
       "status": "ok",
       "createdAt": "2026-03-17T16:14:42.837Z",
       "period": {
         "start": "2026-03-17",
-        "end": "2026-12-16"
+        "end": "2026-12-17"
       },
       "yearlyRanges": [
         {
           "start": "2026-03-17",
-          "end": "2026-12-16",
-          "downloads": 2370
+          "end": "2026-12-17",
+          "downloads": 2371
         }
       ]
     }
