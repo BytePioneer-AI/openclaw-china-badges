@@ -8,11 +8,11 @@
     "end": "2026-12-18",
     "months": 18
   },
-  "totalDownloads": 268908,
+  "totalDownloads": 269483,
   "packages": [
     {
       "name": "@openclaw-china/channels",
-      "downloads": 27634,
+      "downloads": 27672,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -21,7 +21,7 @@
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 34227,
+      "downloads": 34352,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -30,7 +30,7 @@
     },
     {
       "name": "@openclaw-china/feishu-china",
-      "downloads": 21093,
+      "downloads": 21112,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -39,7 +39,7 @@
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 23602,
+      "downloads": 23640,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -48,7 +48,7 @@
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 70498,
+      "downloads": 70660,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -57,7 +57,7 @@
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 6189,
+      "downloads": 6201,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -66,7 +66,7 @@
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 47506,
+      "downloads": 47635,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -75,7 +75,7 @@
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 30996,
+      "downloads": 31035,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
@@ -84,7 +84,7 @@
     },
     {
       "name": "@openclaw-china/wecom-kf",
-      "downloads": 7163,
+      "downloads": 7176,
       "status": "ok",
       "period": {
         "start": "2025-06-18",
