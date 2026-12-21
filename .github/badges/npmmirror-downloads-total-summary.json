@@ -7,11 +7,11 @@
     "end": "2026-12-21",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 99676,
+  "totalDownloads": 99686,
   "packages": [
     {
       "name": "@openclaw-china/channels",
-      "downloads": 8214,
+      "downloads": 8217,
       "status": "ok",
       "createdAt": "2026-01-30T05:37:34.674Z",
       "period": {
@@ -22,13 +22,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-21",
-          "downloads": 8214
+          "downloads": 8217
         }
       ]
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 14046,
+      "downloads": 14047,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
@@ -39,7 +39,7 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-21",
-          "downloads": 14046
+          "downloads": 14047
         }
       ]
     },
@@ -62,7 +62,7 @@
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 9934,
+      "downloads": 9936,
       "status": "ok",
       "createdAt": "2026-02-06T06:31:54.761Z",
       "period": {
@@ -73,13 +73,13 @@
         {
           "start": "2026-02-06",
           "end": "2026-12-21",
-          "downloads": 9934
+          "downloads": 9936
         }
       ]
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 27964,
+      "downloads": 27965,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
@@ -90,7 +90,7 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-21",
-          "downloads": 27964
+          "downloads": 27965
         }
       ]
     },
@@ -113,7 +113,7 @@
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 15003,
+      "downloads": 15005,
       "status": "ok",
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
@@ -124,13 +124,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-21",
-          "downloads": 15003
+          "downloads": 15005
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11748,
+      "downloads": 11749,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
@@ -141,7 +141,7 @@
         {
           "start": "2026-02-04",
           "end": "2026-12-21",
-          "downloads": 11748
+          "downloads": 11749
         }
       ]
     },

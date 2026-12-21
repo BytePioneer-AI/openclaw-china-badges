@@ -8,7 +8,7 @@
     "end": "2026-12-21",
     "months": 18
   },
-  "totalDownloads": 270711,
+  "totalDownloads": 271075,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -21,7 +21,7 @@
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 34656,
+      "downloads": 34775,
       "status": "ok",
       "period": {
         "start": "2025-06-21",
@@ -39,7 +39,7 @@
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 23685,
+      "downloads": 23687,
       "status": "ok",
       "period": {
         "start": "2025-06-21",
@@ -48,7 +48,7 @@
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 71068,
+      "downloads": 71190,
       "status": "ok",
       "period": {
         "start": "2025-06-21",
@@ -66,7 +66,7 @@
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 47946,
+      "downloads": 48067,
       "status": "ok",
       "period": {
         "start": "2025-06-21",
