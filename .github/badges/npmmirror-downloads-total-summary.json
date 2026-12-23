@@ -7,11 +7,11 @@
     "end": "2026-12-23",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 99749,
+  "totalDownloads": 99752,
   "packages": [
     {
       "name": "@openclaw-china/channels",
-      "downloads": 8217,
+      "downloads": 8218,
       "status": "ok",
       "createdAt": "2026-01-30T05:37:34.674Z",
       "period": {
@@ -22,13 +22,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-23",
-          "downloads": 8217
+          "downloads": 8218
         }
       ]
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 14050,
+      "downloads": 14051,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
@@ -39,7 +39,7 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-23",
-          "downloads": 14050
+          "downloads": 14051
         }
       ]
     },
@@ -130,7 +130,7 @@
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11751,
+      "downloads": 11752,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
@@ -141,7 +141,7 @@
         {
           "start": "2026-02-04",
           "end": "2026-12-23",
-          "downloads": 11751
+          "downloads": 11752
         }
       ]
     },
