@@ -4,10 +4,10 @@
   "registry": "npmmirror",
   "period": {
     "label": "npmmirror historical total aggregated by yearly range API",
-    "end": "2026-12-23",
+    "end": "2026-12-24",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 99752,
+  "totalDownloads": 99759,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -16,115 +16,115 @@
       "createdAt": "2026-01-30T05:37:34.674Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "downloads": 8218
         }
       ]
     },
     {
       "name": "@openclaw-china/dingtalk",
-      "downloads": 14051,
+      "downloads": 14052,
       "status": "ok",
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-23",
-          "downloads": 14051
+          "end": "2026-12-24",
+          "downloads": 14052
         }
       ]
     },
     {
       "name": "@openclaw-china/feishu-china",
-      "downloads": 7863,
+      "downloads": 7864,
       "status": "ok",
       "createdAt": "2026-02-08T11:04:21.987Z",
       "period": {
         "start": "2026-02-08",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-02-08",
-          "end": "2026-12-23",
-          "downloads": 7863
+          "end": "2026-12-24",
+          "downloads": 7864
         }
       ]
     },
     {
       "name": "@openclaw-china/qqbot",
-      "downloads": 9938,
+      "downloads": 9939,
       "status": "ok",
       "createdAt": "2026-02-06T06:31:54.761Z",
       "period": {
         "start": "2026-02-06",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-02-06",
-          "end": "2026-12-23",
-          "downloads": 9938
+          "end": "2026-12-24",
+          "downloads": 9939
         }
       ]
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 28013,
+      "downloads": 28015,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-23",
-          "downloads": 28013
+          "end": "2026-12-24",
+          "downloads": 28015
         }
       ]
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 2517,
+      "downloads": 2518,
       "status": "ok",
       "createdAt": "2026-03-20T16:40:15.695Z",
       "period": {
         "start": "2026-03-20",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-03-20",
-          "end": "2026-12-23",
-          "downloads": 2517
+          "end": "2026-12-24",
+          "downloads": 2518
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 15010,
+      "downloads": 15011,
       "status": "ok",
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-01-30",
-          "end": "2026-12-23",
-          "downloads": 15010
+          "end": "2026-12-24",
+          "downloads": 15011
         }
       ]
     },
@@ -135,12 +135,12 @@
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
         "start": "2026-02-04",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-02-04",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "downloads": 11752
         }
       ]
@@ -152,12 +152,12 @@
       "createdAt": "2026-03-17T16:14:42.837Z",
       "period": {
         "start": "2026-03-17",
-        "end": "2026-12-23"
+        "end": "2026-12-24"
       },
       "yearlyRanges": [
         {
           "start": "2026-03-17",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "downloads": 2390
         }
       ]
