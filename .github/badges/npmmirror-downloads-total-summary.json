@@ -7,7 +7,7 @@
     "end": "2026-12-24",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 99759,
+  "totalDownloads": 99766,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -79,7 +79,7 @@
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 28015,
+      "downloads": 28018,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
@@ -90,13 +90,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-24",
-          "downloads": 28015
+          "downloads": 28018
         }
       ]
     },
     {
       "name": "@openclaw-china/wechat-mp",
-      "downloads": 2518,
+      "downloads": 2519,
       "status": "ok",
       "createdAt": "2026-03-20T16:40:15.695Z",
       "period": {
@@ -107,13 +107,13 @@
         {
           "start": "2026-03-20",
           "end": "2026-12-24",
-          "downloads": 2518
+          "downloads": 2519
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom",
-      "downloads": 15011,
+      "downloads": 15012,
       "status": "ok",
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
@@ -124,13 +124,13 @@
         {
           "start": "2026-01-30",
           "end": "2026-12-24",
-          "downloads": 15011
+          "downloads": 15012
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11752,
+      "downloads": 11753,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
@@ -141,13 +141,13 @@
         {
           "start": "2026-02-04",
           "end": "2026-12-24",
-          "downloads": 11752
+          "downloads": 11753
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-kf",
-      "downloads": 2390,
+      "downloads": 2391,
       "status": "ok",
       "createdAt": "2026-03-17T16:14:42.837Z",
       "period": {
@@ -158,7 +158,7 @@
         {
           "start": "2026-03-17",
           "end": "2026-12-24",
-          "downloads": 2390
+          "downloads": 2391
         }
       ]
     }
