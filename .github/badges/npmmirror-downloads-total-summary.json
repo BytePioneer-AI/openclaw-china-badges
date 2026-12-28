@@ -7,7 +7,7 @@
     "end": "2026-12-28",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 99811,
+  "totalDownloads": 99812,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -130,7 +130,7 @@
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11760,
+      "downloads": 11761,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
@@ -141,7 +141,7 @@
         {
           "start": "2026-02-04",
           "end": "2026-12-28",
-          "downloads": 11760
+          "downloads": 11761
         }
       ]
     },
