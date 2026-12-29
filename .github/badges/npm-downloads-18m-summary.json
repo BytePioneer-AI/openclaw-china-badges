@@ -4,8 +4,8 @@
   "registry": "npm public registry",
   "period": {
     "label": "npm public API longest window",
-    "start": "2025-06-28",
-    "end": "2026-12-28",
+    "start": "2025-06-29",
+    "end": "2026-12-29",
     "months": 18
   },
   "totalDownloads": 274856,
@@ -15,8 +15,8 @@
       "downloads": 27995,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -24,8 +24,8 @@
       "downloads": 35666,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -33,8 +33,8 @@
       "downloads": 21368,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -42,8 +42,8 @@
       "downloads": 23869,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -51,8 +51,8 @@
       "downloads": 72160,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -60,8 +60,8 @@
       "downloads": 6259,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -69,8 +69,8 @@
       "downloads": 49047,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -78,8 +78,8 @@
       "downloads": 31247,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     },
     {
@@ -87,8 +87,8 @@
       "downloads": 7245,
       "status": "ok",
       "period": {
-        "start": "2025-06-28",
-        "end": "2026-12-28"
+        "start": "2025-06-29",
+        "end": "2026-12-29"
       }
     }
   ],
