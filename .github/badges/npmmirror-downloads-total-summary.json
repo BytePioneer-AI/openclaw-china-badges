@@ -4,10 +4,10 @@
   "registry": "npmmirror",
   "period": {
     "label": "npmmirror historical total aggregated by yearly range API",
-    "end": "2027-01-01",
+    "end": "2027-01-02",
     "rangeMode": "package created date -> current date, split by calendar year"
   },
-  "totalDownloads": 99980,
+  "totalDownloads": 99982,
   "packages": [
     {
       "name": "@openclaw-china/channels",
@@ -16,7 +16,7 @@
       "createdAt": "2026-01-30T05:37:34.674Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -26,7 +26,7 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 4
         }
       ]
@@ -38,7 +38,7 @@
       "createdAt": "2026-01-30T05:31:27.109Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -48,7 +48,7 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 4
         }
       ]
@@ -60,7 +60,7 @@
       "createdAt": "2026-02-08T11:04:21.987Z",
       "period": {
         "start": "2026-02-08",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -70,7 +70,7 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 4
         }
       ]
@@ -82,7 +82,7 @@
       "createdAt": "2026-02-06T06:31:54.761Z",
       "period": {
         "start": "2026-02-06",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -92,19 +92,19 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 4
         }
       ]
     },
     {
       "name": "@openclaw-china/shared",
-      "downloads": 28072,
+      "downloads": 28073,
       "status": "ok",
       "createdAt": "2026-01-30T05:30:19.337Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -114,8 +114,8 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
-          "downloads": 4
+          "end": "2027-01-02",
+          "downloads": 5
         }
       ]
     },
@@ -126,7 +126,7 @@
       "createdAt": "2026-03-20T16:40:15.695Z",
       "period": {
         "start": "2026-03-20",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -136,7 +136,7 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 4
         }
       ]
@@ -148,7 +148,7 @@
       "createdAt": "2026-01-30T11:50:49.176Z",
       "period": {
         "start": "2026-01-30",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -158,19 +158,19 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 4
         }
       ]
     },
     {
       "name": "@openclaw-china/wecom-app",
-      "downloads": 11778,
+      "downloads": 11779,
       "status": "ok",
       "createdAt": "2026-02-04T16:05:59.811Z",
       "period": {
         "start": "2026-02-04",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -180,8 +180,8 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
-          "downloads": 5
+          "end": "2027-01-02",
+          "downloads": 6
         }
       ]
     },
@@ -192,7 +192,7 @@
       "createdAt": "2026-03-17T16:14:42.837Z",
       "period": {
         "start": "2026-03-17",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "yearlyRanges": [
         {
@@ -202,7 +202,7 @@
         },
         {
           "start": "2027-01-01",
-          "end": "2027-01-01",
+          "end": "2027-01-02",
           "downloads": 5
         }
       ]
